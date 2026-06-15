@@ -1,0 +1,62 @@
+{
+  "EdTech": [
+    {
+      "competitor": "Skillacademy",
+      "category": "PRICE",
+      "issue": "High pricing structure with no monthly subscription options.",
+      "content": "I wanted to try just one class, but they forced me to buy a yearly subscription for $120. There is no monthly billing. For students, this upfront cost is way too high and completely unfair."
+    },
+    {
+      "competitor": "CodeLearn",
+      "category": "TRUST",
+      "issue": "Hidden charges and auto-renewal without warning.",
+      "content": "They auto-renewed my plan without sending a confirmation email. When I asked for a refund, support said it was in the terms. I feel scammed and do not trust their billing practices anymore."
+    },
+    {
+      "competitor": "EdFlow",
+      "category": "CONVENIENCE",
+      "issue": "Clunky mobile onboarding and slow interface.",
+      "content": "Signing up on my phone took 15 minutes. The verification email took forever to arrive, and the interface keeps freezing on the login page. I just wanted to watch a quick lecture!"
+    }
+  ],
+  "FinTech": [
+    {
+      "competitor": "SpendWise",
+      "category": "PRICE",
+      "issue": "Premium tier is overpriced compared to free budget tracking sheets.",
+      "content": "Charging $8/month just to link bank accounts is too expensive. I can import my CSV manually to Google Sheets for free. The premium value is simply not there."
+    },
+    {
+      "competitor": "SafeVault",
+      "category": "TRUST",
+      "issue": "Security concerns over Plaid integration and third-party data access.",
+      "content": "They demand full login credentials to my bank accounts. There's no clear explanation of how they store these tokens, and their privacy policy states they can share metadata with partners. Unacceptable."
+    },
+    {
+      "competitor": "QuickTrade",
+      "category": "CONVENIENCE",
+      "issue": "Extremely complex KYC onboarding process.",
+      "content": "It took me 3 days to get verified. They rejected my ID photograph three times without giving a specific reason. The UI layout for submitting documents is very confusing."
+    }
+  ],
+  "SaaS": [
+    {
+      "competitor": "TaskFlow",
+      "category": "PRICE",
+      "issue": "Steep seat-based pricing model.",
+      "content": "We had to pay for a minimum of 5 users even though there are only 2 people in our startup. $50/month for 2 active seats is too expensive for early-stage companies."
+    },
+    {
+      "competitor": "CloudSync",
+      "category": "TRUST",
+      "issue": "No GDPR compliance or self-host options.",
+      "content": "Our legal team blocked this tool because all data is stored on US-based servers without standard contractual clauses. We need strict GDPR compliance and on-premise hosting."
+    },
+    {
+      "competitor": "Boardy",
+      "category": "CONVENIENCE",
+      "issue": "Steep learning curve for non-technical team members.",
+      "content": "Configuring a single workspace requires setting up custom fields, schemas, and automation rules. My marketing team found it way too complicated and went back to Trello."
+    }
+  ]
+}
